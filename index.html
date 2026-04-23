@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DecodeLabs | Modern Web Solutions & Digital Evolution</title>
+    <meta name="description"
+        content="DecodeLabs provides cutting-edge web development, UI/UX design, and digital strategy to help your business scale.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Roboto+Mono:wght@500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="header__logo">
+                <span class="logo__text">Decode</span><span class="logo__highlight">Web</span>
+            </a>
+            <nav class="header__nav" aria-label="Main Navigation">
+                <ul class="header__list">
+                    <li class="header__item"><a href="#home" class="header__link">Home</a></li>
+                    <li class="header__item"><a href="#services" class="header__link">Services</a></li>
+                    <li class="header__item"><a href="#about" class="header__link">About</a></li>
+                    <li class="header__item"><a href="#contact" class="header__link header__link--cta">Get Started</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">We Decode the Future of <span class="hero__title-accent">Web
+                            Experience</span></h1>
+                    <p class="hero__description">
+                        DecodeLabs helps brands build performant, accessible, and high-converting digital products
+                        through modern engineering and creative design.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#services" class="btn btn--primary">Explore Services</a>
+                        <a href="#about" class="btn btn--secondary">Our Process</a>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <!-- Placeholder representing modern tech atmosphere -->
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=800"
+                        alt="Abstract digital network visualization" class="hero__image" width="800" height="600">
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section (CSS Grid) -->
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Expertise</h2>
+                    <p class="section-subtitle">Comprehensive solutions tailored for the modern web.</p>
+                </div>
+                <div class="services__grid">
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">🌐</div>
+                        <h3 class="service-card__title">Web Development</h3>
+                        <p class="service-card__text">
+                            Scalable, lightning-fast web applications built with modern frameworks and semantic
+                            principles.
+                        </p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">🎨</div>
+                        <h3 class="service-card__title">UI/UX Design</h3>
+                        <p class="service-card__text">
+                            User-centric designs that prioritize accessibility, flow, and high-fidelity aesthetics.
+                        </p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-card__icon" aria-hidden="true">🚀</div>
+                        <h3 class="service-card__title">Performance Audit</h3>
+                        <p class="service-card__text">
+                            In-depth analysis and optimization to ensure your site scores 100 on Core Web Vitals.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section (Flexbox) -->
+        <section id="about" class="about">
+            <div class="container about__container">
+                <div class="about__visual">
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800"
+                        alt="Team collaborating on a project" class="about__image" width="800" height="533">
+                </div>
+                <div class="about__content">
+                    <h2 class="section-title">Why DecodeLabs?</h2>
+                    <p class="about__text">
+                        Founded by developers who believe that quality code and stunning design should go hand-in-hand.
+                        We don't just build websites; we build digital ecosystems that evolve with your business.
+                    </p>
+                    <ul class="about__list">
+                        <li><strong>Semantic Excellence:</strong> We value clean structure over "div soup".</li>
+                        <li><strong>Performance First:</strong> Every millisecond counts.</li>
+                        <li><strong>Inclusive Design:</strong> Accessibility is never an afterthought.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__brand">
+                <a href="#" class="footer__logo">Decode<span>Labs</span></a>
+                <p class="footer__tagline">Engineering the digital edge.</p>
+            </div>
+            <div class="footer__group">
+                <h4 class="footer__title">Navigation</h4>
+                <ul class="footer__links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </div>
+            <div class="footer__group">
+                <h4 class="footer__title">Contact</h4>
+                <ul class="footer__links">
+                    <li>hello@decodelabs.com</li>
+                    <li>123 Innovation Drive, SF</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <div class="container">
+                <p>&copy; 2026 DecodeLabs. All rights reserved. | W3C Validated Structure</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
